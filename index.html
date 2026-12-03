@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10251b">
+<meta name="description" content="Vertprime — informations et accompagnement responsable.">
+<title>Vertprime — Naturellement distinct</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1711;--panel:#14271c;--green:#a8d57a;--muted:#b9c8ba;--line:#2d4835}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f7f2;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:22px max(6vw,22px);display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+.logo{font-size:1.55rem;font-weight:850;letter-spacing:.13em;color:var(--green)}nav a{color:#e9f1e8;text-decoration:none;margin-left:22px;font-size:.95rem}
+main{max-width:1120px;margin:auto;padding:70px 24px}.hero{min-height:440px;display:grid;align-content:center;gap:20px;background:radial-gradient(ellipse at 80% 30%,#294a31 0,transparent 45%),linear-gradient(130deg,#13291c,#0b1711);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,7vw,76px)}
+.eyebrow{color:var(--green);text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:750}h1{font-size:clamp(2.7rem,7vw,5.5rem);line-height:.99;max-width:760px;margin:0;letter-spacing:-.055em}h1 span{color:var(--green)}p{color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}.btn{display:inline-block;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:750;background:var(--green);color:#102017}.btn.alt{background:transparent;color:#f5f7f2;border:1px solid #78927c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:28px 0 54px}.tile{padding:25px;background:var(--panel);border:1px solid var(--line);border-radius:20px}.tile h2{margin-top:0;color:var(--green);font-size:1.25rem}.tile p{margin-bottom:0}.notice{padding:20px;border-left:3px solid var(--green);background:#132319;border-radius:0 14px 14px 0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:28px max(6vw,22px);color:#9caf9f;font-size:.9rem}
+@media(max-width:650px){header{align-items:flex-start;gap:12px;flex-direction:column}nav a{margin:0 16px 0 0}main{padding:34px 16px}.hero{min-height:390px}}
+</style>
+</head>
+<body>
+<header><div class="logo">VERTPRIME</div><nav><a href="#approche">Notre approche</a><a href="#acces">Espaces</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class="hero"><div class="eyebrow">Qualité · Transparence · Responsabilité</div><h1>Naturellement <span>distinct.</span></h1><p>Bienvenue chez Vertprime. Découvrez notre approche, nos engagements et les informations utiles pour communiquer avec notre équipe.</p><div class="actions"><a class="btn" href="#approche">Découvrir Vertprime</a><a class="btn alt" href="#contact">Nous contacter</a></div></section>
+<section id="approche"><div class="eyebrow" style="margin-top:52px">Notre engagement</div><h2 style="font-size:2rem;margin:8px 0">Une approche responsable, avant tout.</h2><div class="grid"><article class="tile"><h2>Transparence</h2><p>Des informations claires et un engagement envers des pratiques responsables.</p></article><article class="tile"><h2>Conformité</h2><p>Les activités et services sont soumis aux lois et autorisations applicables dans chaque territoire.</p></article><article class="tile"><h2>Accompagnement</h2><p>Une équipe disponible pour répondre aux questions et orienter les visiteurs.</p></article></div></section>
+<section id="acces"><div class="eyebrow">Accès sécurisé</div><h2 style="font-size:2rem;margin:8px 0">Vos espaces Vertprime</h2><div class="grid"><article class="tile"><h2>Espace client</h2><p>Le portail client est en préparation. L'inscription et la connexion seront activées après la mise en place d'une base de données sécurisée et des vérifications requises.</p></article><article class="tile"><h2>Administration</h2><p>L'interface d'administration privée sera activée avec une authentification sécurisée et des permissions réservées aux personnes autorisées.</p></article></div></section>
+<section id="contact"><div class="notice"><strong style="color:#f5f7f2">Information importante</strong><br>Ce site est une première vitrine informative. Il ne permet pas de commander, acheter ou expédier des produits. Toute activité commerciale éventuelle devra être vérifiée et configurée conformément aux autorisations et aux lois applicables.</div></section>
+</main>
+<footer>© <span id="year"></span> Vertprime. Tous droits réservés.</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
