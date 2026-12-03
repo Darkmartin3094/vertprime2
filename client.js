@@ -1,0 +1,6 @@
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from "./supabase-config.js";
+const status=document.querySelector("#status");
+const ready=SUPABASE_URL.startsWith("https://")&&!SUPABASE_URL.includes("VOTRE-PROJET")&&!SUPABASE_ANON_KEY.includes("VOTRE_CLE");
+if(!ready){status.textContent="Portail non activé : ajoutez les paramètres publics Supabase dans supabase-config.js après avoir créé le projet.";}
+else {const supabase=createClient(SUPABASE_URL,SUPABASE_ANON_KEY);async function auth(mode){const email=document.querySelector("#email").value;const password=document.querySelector("#password").value;status.textContent="Traitement…";const result=mode==="signup"?await supabase.auth.signUp({email,password}):await supabase.auth.signInWithPassword({email,password});status.textContent=result.error?result.error.message:(mode==="signup"?"Vérifiez votre courriel pour confirmer l'inscription.":"Connexion réussie. Votre espace client sera complété dans une prochaine version.");}document.querySelector("#signup").addEventListener("click",()=>auth("signup"));document.querySelector("#login").addEventListener("click",()=>auth("login"));}
