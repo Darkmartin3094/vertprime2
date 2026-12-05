@@ -24,5 +24,9 @@ Le dépôt est `Darkmartin3094/vertprime2`. Le workflow GitHub Actions `.github/
 
 **Important :** ne jamais publier une clé `service_role`, un mot de passe ou un secret dans GitHub. La clé anon est publique; l'accès doit être protégé par les politiques RLS. Faire auditer le schéma et les politiques avant toute collecte réelle. Compléter et faire vérifier `confidentialite.html` avant l'ouverture des inscriptions.
 
+## État du projet
+
+Le site présente le projet Vertprime à Hawkesbury, Ontario. Les pages publiques et les écrans de portail sont en place. Le site demeure informatif seulement; aucun achat, paiement Interac, commande ou livraison n’est proposé.
+
 ## Limites actuelles
 La structure web et les écrans sont déposés, mais la base Supabase n'est pas encore créée ni connectée. Les inscriptions en ligne ne fonctionneront pas avant sa configuration. Le catalogue est informatif seulement : aucun produit commercial, panier, paiement, commande ou expédition n'est activé. Toute activité liée au cannabis doit être vérifiée selon les licences, les règles d'âge, les lois de protection des renseignements et les restrictions de chaque territoire.
