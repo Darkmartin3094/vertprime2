@@ -13,7 +13,9 @@ as $$ select exists (select 1 from public.profiles where id = auth.uid() and rol
 revoke all on function public.is_admin() from public;
 grant execute on function public.is_admin() to authenticated;
 create policy "client reads own profile" on public.profiles for select to authenticated using (id = auth.uid() or public.is_admin());
-create policy "client updates own email only" on public.profiles for update to authenticated using (id = auth.uid()) with check (id = auth.uid() and role = 'client');
+-- Aucun client ne peut modifier directement son profil ou son rôle.
+revoke insert, update, delete on public.profiles from anon, authenticated;
+grant select on public.profiles to authenticated;
 create policy "admin reads all profiles" on public.profiles for select to authenticated using (public.is_admin());
 create or replace function public.handle_new_user()
 returns trigger language plpgsql security definer set search_path = public
